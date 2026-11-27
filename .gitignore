@@ -1,2 +1,4 @@
 backups/
 work_space/
+android_home*.tgz
+# llm: claude-opus-5-5 | 2026-11-27 | dist_files/.gitignore | ignore android_home*.tgz (local star-bridge save)
